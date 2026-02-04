@@ -1,0 +1,19 @@
+{
+  "name": "phone-clock",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "concurrently \"node index.js\" \"node bs.js\""
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4"
+  }
+}
